@@ -1,0 +1,65 @@
+// ==================== 🎨 Colors ==================== //
+$bg-white: #f5f9fe;    // Background trắng hơi xanh
+$bg-gray: #656774;     // Xám trung tính
+$bg-primary: #2a73dd;  // Màu chính (primary)
+$text-gray: #1d365e;   // Xám đậm chữ
+
+// Extra colors
+$bg-secondary: #ff9800; // Màu phụ (cam)
+$bg-success: #4caf50;   // Thành công (xanh lá)
+$bg-warning: #ffc107;   // Cảnh báo (vàng)
+$bg-danger: #f44336;    // Lỗi (đỏ)
+$bg-info: #17a2b8;      // Thông tin (xanh ngọc)
+
+$text-dark: #0a0a0a;    // Chữ đen
+$text-light: #fafafa;   // Chữ trắng sáng
+
+// ==================== ✍ Typography ==================== //
+// Font family
+$font-primary: 'Nunito Sans', sans-serif;
+$font-secondary: 'Roboto', sans-serif;
+
+// Font weights
+$fw-thin: 100;
+$fw-extralight: 200;
+$fw-light: 300;
+$fw-normal: 400;
+$fw-medium: 500;
+$fw-semibold: 600;
+$fw-bold: 700;
+$fw-extrabold: 800;
+$fw-black: 900;
+
+// Font sizes
+$fs-xs: 12px;
+$fs-sm: 14px;
+$fs-md: 16px;
+$fs-lg: 18px;
+$fs-xl: 20px;
+$fs-xxl: 24px;
+$fs-display: 32px;
+
+// ==================== 📏 Spacing ==================== //
+$space-xs: 4px;
+$space-sm: 8px;
+$space-md: 16px;
+$space-lg: 24px;
+$space-xl: 32px;
+$space-xxl: 48px;
+
+// ==================== 🌫 Shadows ==================== //
+$shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.12);
+$shadow-md: 0 3px 6px rgba(0, 0, 0, 0.16);
+$shadow-lg: 0 10px 20px rgba(0, 0, 0, 0.19);
+
+// ==================== 📐 Border Radius ==================== //
+$radius-sm: 4px;
+$radius-md: 8px;
+$radius-lg: 16px;
+$radius-pill: 50px;
+$radius-round: 50%;
+
+// ==================== ⚡ Z-Index ==================== //
+$z-tooltip: 1000;
+$z-fixed: 1050;
+$z-modal: 1100;

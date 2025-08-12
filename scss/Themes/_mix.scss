@@ -1,0 +1,18 @@
+@import "./variable";
+
+@mixin renderText($fs: $fs-md, $fw: $fw-normal, $color: $text-gray, $mb: 30px) {
+  font-size: $fs;
+  font-weight: $fw;
+  color: $color;
+  margin-bottom: $mb;
+}
+@mixin rederButton($bg: $bg-white, $p: 15px 44px, $border: 2px solid $bg-primary, $shadow: $shadow-lg, $radius: $radius-md, $fs: $fs-sm, $color: $bg-primary, $fw: $fw-semibold) {
+  background: $bg;
+  padding: $p;
+  border: $border;
+  box-shadow: $shadow;
+  border-radius: $radius;
+  font-size: $fs;
+  color: $color;
+  font-weight: $fw;
+}
